@@ -25,13 +25,13 @@ This will start the backend server to recieve the board and solve for all the po
 
 ## Notes
 
-The server solves for words of all possible size, but this is filtered in the frontend to only include words of size 3+. To change this modify the following line in the WordDisplay.tsx file:
+The server solves for words of all possible size, but this is filtered in the frontend to only include words of size 3+. To change this modify the following line in the [WordDisplay.tsx] file:
 
 ```typescript
 const minWordSize: number = 3;
 ```
 
-I used a dictionary of words found online. However the dictionary used in GamePigeon is more restrictive, which may lead to words showing up in the solve that aren't accepted in GamePigeon
+I used a dictionary of words found online. However the dictionary used in GamePigeon is more restrictive, which may lead to words showing up in the solve that aren't accepted in GamePigeon ([words_dictionary.json])
 
 Future Additions
 - Improved UI
@@ -43,3 +43,5 @@ Future Additions
 [GamePigeon]: <https://apps.apple.com/us/app/gamepigeon/id1124197642>
 [React]: <https://react.dev/>
 [Spring Boot]: <https://spring.io/projects/spring-boot>
+[words_dictionary.json]: <https://github.com/Kevin7115/WordHunt-Solver/blob/main/word-hunt/src/main/resources/data/words_dictionary.json>
+[WordDisplay.tsx]: <https://github.com/Kevin7115/WordHunt-Solver/blob/main/wordHuntClient/src/WordDisplay.tsx#L10>
