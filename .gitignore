@@ -1,0 +1,43 @@
+### Client ###
+
+# Logs
+wordHuntClient/logs
+wordHuntClient/*.log
+wordHuntClient/npm-debug.log*
+wordHuntClient/yarn-debug.log*
+wordHuntClient/yarn-error.log*
+wordHuntClient/pnpm-debug.log*
+wordHuntClient/lerna-debug.log*
+
+wordHuntClient/node_modules
+wordHuntClient/dist
+wordHuntClient/dist-ssr
+wordHuntClient/*.local
+
+### Server ###
+word-hunt/HELP.md
+word-hunt/target/
+word-hunt/.mvn/wrapper/maven-wrapper.jar
+word-hunt/!**/src/main/**/target/
+word-hunt/!**/src/test/**/target/
+
+### STS ###
+word-hunt/.apt_generated
+word-hunt/.classpath
+word-hunt/.factorypath
+word-hunt/.project
+word-hunt/.settings
+word-hunt/.springBeans
+word-hunt/.sts4-cache
+
+
+### Editor directories and files ###
+word-hunt/.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
